@@ -6,13 +6,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kiriki\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-28 00:39+0000\n"
-"PO-Revision-Date: 2024-10-02 11:22+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -158,7 +159,7 @@ msgstr ""
 #: kiriki.cpp:207
 #, kde-format
 msgid "Demonstration. Press \"New\" to start a new game."
-msgstr "Demonstrācija. Spiediet „Jauna“, lai sāktu jaunu partiju."
+msgstr "Demonstrācija. Spied „Jauna“, lai sāktu jaunu partiju."
 
 #: kiriki.cpp:216
 #, kde-format
@@ -218,7 +219,7 @@ msgstr "„Yahtzee“ kauliņu spēle KDE videi"
 #: main.cpp:49
 #, kde-format
 msgid "© 2005-2007 Albert Astals Cid"
-msgstr "© 2005—2007 Albert Astals Cid"
+msgstr "© 2005–2007 Albert Astals Cid"
 
 #: main.cpp:52
 #, kde-format
@@ -229,37 +230,37 @@ msgstr "Albert Astals Cid"
 #, kde-format
 msgctxt "@title:row"
 msgid "1s"
-msgstr "1 sek."
+msgstr "Vieninieki"
 
 #: scores.cpp:66
 #, kde-format
 msgctxt "@title:row"
 msgid "2s"
-msgstr "2 sek."
+msgstr "Divnieki"
 
 #: scores.cpp:67
 #, kde-format
 msgctxt "@title:row"
 msgid "3s"
-msgstr "3 sek."
+msgstr "Trijnieki"
 
 #: scores.cpp:68
 #, kde-format
 msgctxt "@title:row"
 msgid "4s"
-msgstr "4 sek."
+msgstr "Četrinieki"
 
 #: scores.cpp:69
 #, kde-format
 msgctxt "@title:row"
 msgid "5s"
-msgstr "5 sek."
+msgstr "Piecinieki"
 
 #: scores.cpp:70
 #, kde-format
 msgctxt "@title:row"
 msgid "6s"
-msgstr "6 sek."
+msgstr "Sešinieki"
 
 #: scores.cpp:71
 #, kde-format
@@ -271,7 +272,7 @@ msgstr "Bonuss, ja > 62"
 #, kde-format
 msgctxt "@title:row"
 msgid "Upper total"
-msgstr "Augstākie kopā"
+msgstr "Augšējā daļa kopā"
 
 #: scores.cpp:74
 #, kde-format
@@ -319,7 +320,7 @@ msgstr "Iespēja"
 #, kde-format
 msgctxt "@title:row"
 msgid "Lower Total"
-msgstr "Zemākie kopā"
+msgstr "Apakšējā daļa kopā"
 
 #: scores.cpp:83
 #, kde-format
